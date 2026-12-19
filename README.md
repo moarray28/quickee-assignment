@@ -41,3 +41,13 @@ npm start
 - **Edge Cases & Fallbacks:** Included empty states (bag, filtered catalog, missing product), coupon unlock thresholds, form validation (UPI ID, Card network detection, COD `< ₹5,000`), and double-tap protection on payment.
 - **What I'd Improve With More Time:** Add a PostgreSQL/Prisma backend for real inventory & order history, End-to-End Playwright/Jest tests, and a downloadable PDF receipt on the Success screen.
 
+## Demo Video & Screenshots
+- **Demo Video:** _Add your 1–2 min screen recording link or GitHub-hosted video here_
+- **Screenshots (Desktop & Mobile):**
+  - Product Listing (`/`)
+  - Product Detail (`/product/[id]`)
+  - Bag (`/bag`)
+  - Coupons (`/coupons`)
+  - Checkout & Payment (`/checkout`)
+  - Payment Success (`/success`)
+

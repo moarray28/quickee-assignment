@@ -6,9 +6,7 @@ A 5-screen e-commerce checkout flow built for the **Quickeee Software Developmen
 - **Framework:** Next.js (App Router) + TypeScript
 - **Styling:** Tailwind CSS
 - **State & Persistence:** React Context + `localStorage` (no backend; product catalog, coupons, and payments are mocked locally)
-
-Why no database? The assignment specifies *"No backend. Mock it."* Keeping state in React Context + `localStorage` ensures the bag, applied coupon, and totals stay in sync across all 5 screens and survive page refreshes.
-
+ 
 ## The 5-Screen Flow
 1. **Product Listing (`/`)** — 12+ PC & laptop components (GPUs, CPUs, Mechanical Keyboards, RAM, SSDs, etc.) with Indian currency formatting (`₹`), sorting (price low-to-high, high-to-low, discount), category filtering, and variant selection.
 2. **Bag (`/bag`)** — Item list with quantity steppers, inline variant switching, removal, price breakdown (Total MRP, Discount, Coupon Discount, Delivery Fee), free delivery threshold (`₹999`), and empty state.

@@ -1,0 +1,51 @@
+import { Coupon } from "@/types/store";
+
+export const COUPONS: Coupon[] = [
+  {
+    code: "RIG200",
+    title: "Flat ₹200 off on accessories",
+    description: "Valid on orders above ₹1,500 across all PC & laptop parts.",
+    type: "flat",
+    value: 200,
+    minOrder: 1500,
+    expiry: "31 Dec 2026",
+  },
+  {
+    code: "SILICON15",
+    title: "15% off up to ₹300",
+    description: "Save 15% on your hardware bag. Maximum discount ₹300.",
+    type: "percent",
+    value: 15,
+    maxDiscount: 300,
+    minOrder: 2000,
+    expiry: "31 Dec 2026",
+  },
+  {
+    code: "BUILD500",
+    title: "Flat ₹500 off on PC builds",
+    description: "Upgrade your rig and save ₹500 on orders of ₹5,000 or more.",
+    type: "flat",
+    value: 500,
+    minOrder: 5000,
+    expiry: "15 Jan 2027",
+  },
+  {
+    code: "GPU10",
+    title: "10% off up to ₹2,500",
+    description: "Big-ticket hardware deal on orders above ₹20,000.",
+    type: "percent",
+    value: 10,
+    maxDiscount: 2500,
+    minOrder: 20000,
+    expiry: "31 Jan 2027",
+  },
+  {
+    code: "FIRST100",
+    title: "Flat ₹100 off",
+    description: "Starter discount on any order above ₹799.",
+    type: "flat",
+    value: 100,
+    minOrder: 799,
+    expiry: "31 Dec 2026",
+  },
+];

@@ -4,7 +4,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 text-xs text-gray-500 sm:flex-row sm:px-6">
       
         <a
-          href="https://github.com/riteshmore/quickee-assignment"
+          href="https://github.com/moarray28/quickee-assignment"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub Repository"

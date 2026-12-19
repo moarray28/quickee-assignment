@@ -42,12 +42,21 @@ npm start
 - **What I'd Improve With More Time:** Add a PostgreSQL/Prisma backend for real inventory & order history, End-to-End Playwright/Jest tests, and a downloadable PDF receipt on the Success screen.
 
 ## Demo Video & Screenshots
-- **Demo Video:** _Add your 1–2 min screen recording link or GitHub-hosted video here_
+- **Demo Video & Screenshots (Google Drive):** [View 1–2 min Screen Recording & Screenshots](https://drive.google.com/drive/folders/1nDjvDKGYuVW5fC9Nn7nWtIk4Gf3IliLe?usp=sharing)
+
+<video controls src="siliconforge.mp4" title="
+"></video>
 - **Screenshots (Desktop & Mobile):**
   - Product Listing (`/`)
+  ![product listing](product_listing.png)
   - Product Detail (`/product/[id]`)
+  ![product detail](product_detail.png)
   - Bag (`/bag`)
+  ![bag](bag.png)
   - Coupons (`/coupons`)
+  ![counpons](coupons.png)
   - Checkout & Payment (`/checkout`)
+  ![checkout](checkout.png)
+  ![payment](payment.png)
   - Payment Success (`/success`)
-
+![success](sucess.png)

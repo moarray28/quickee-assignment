@@ -76,20 +76,19 @@ export default function ProductListingPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
       <section className="mb-5 rounded-xl border border-gray-200 bg-white p-5">
-        <p className="text-xs font-bold uppercase tracking-widest text-slate-500">
-          PC &amp; Laptop Hardware
-        </p>
         <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">
           Build Your Next Rig
         </h1>
-        <p className="mt-1 text-sm text-gray-500">
-          Free delivery on orders above ₹999. All prices in INR.
+         <p className="text-xs font-bold uppercase tracking-widest text-slate-500">
+          PC &amp; Laptop Hardware
         </p>
+       
+        
       </section>
 
       <div
         ref={menuContainerRef}
-        className="sticky top-16 z-30 -mx-4 mb-6 border-b border-slate-200 bg-[#E8EEF5]/95 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-xl sm:border sm:bg-white/95 sm:px-4"
+        className="sticky top-16 z-30 -mx-4 mb-6 border-b border-slate-200 bg-[#E8EEF5]/95 px-4 py-3 backdrop-blur sm:top-[72px] sm:mx-0 sm:rounded-xl sm:border sm:bg-white/95 sm:px-4"
       >
         <div className="flex items-center justify-between gap-3">
           <div className="relative flex items-center gap-2">

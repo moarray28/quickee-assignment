@@ -33,3 +33,11 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 npm run build
 npm start
 ```
+
+## Thought Process & Design Decisions
+- **Design Direction:** Inspired by Amazon and Flipkart's high-trust, light-surface e-commerce patterns (soft bluish-grey `#E8EEF5` canvas, crisp white cards, high-contrast slate typography, and clear emerald discount/savings cues) so shoppers can scan prices, MRP, and actions effortlessly.
+- **User Flow & Navigation:** Added a dedicated **Product Detail Page (`/product/[id]`)** beyond the 5 core screens so variant selection (Edition, Switch, Capacity, Weight) and dynamic per-variant pricing stay clean and focused, while listing cards keep aligned "Add to Bag" actions.
+- **State & Persistence:** Used React Context + `localStorage` instead of a third-party database to keep the bag, applied coupon, and totals synchronized across every screen and persistent across page refreshes.
+- **Edge Cases & Fallbacks:** Included empty states (bag, filtered catalog, missing product), coupon unlock thresholds, form validation (UPI ID, Card network detection, COD `< ₹5,000`), and double-tap protection on payment.
+- **What I'd Improve With More Time:** Add a PostgreSQL/Prisma backend for real inventory & order history, End-to-End Playwright/Jest tests, and a downloadable PDF receipt on the Success screen.
+

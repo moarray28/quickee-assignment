@@ -51,6 +51,7 @@ export default function CheckoutPage() {
     selectAddress,
     addAddress,
     placeOrder,
+    clearBag,
   } = useStore();
 
   // Address modal/form state
@@ -136,6 +137,7 @@ export default function CheckoutPage() {
 
     setTimeout(() => {
       placeOrder(methodLabel);
+      clearBag();
       router.push("/success");
     }, 1200);
   };
